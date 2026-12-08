@@ -8,7 +8,8 @@
 Name: Shan Shaji
 Pronouns: He/Him
 Role: Software Engineer
-Current Focus: Rust 🦀| 🐧 Linux 
+Current Focus: Rust 🦀| 🐧 Linux
+Editor:; neovim | helix (I like both)
 ```
 
 ### ⚡ Recent Activity
